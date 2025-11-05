@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WELCOME TO STRIVE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <style>
+    .container-fluid {
+    width: 118%;
+    padding: 0 15px;
+    margin: 0 ;
+    position: relative;
+    top:10vh;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.col {
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.col-half {
+    width: 50%;
+}
+
+.col-full {
+    width: 100%;
+}
+
+.divPgBlock h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color:#ffff;
+    text-transform: uppercase;
+}
+.divPgBlock span{
+    color:yellow;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.divPgBlockText p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color:#fff;
+    text-align: justify;
+    font-size: 12pt;
+}
+
+.img-fluid {
+    max-width: 68%;
+    height: 100%;
+}
+
+.spBlack {
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .col-half {
+        width: 100%;
+    }
+}
+
+
+
+        .history-snapshots {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            position: relative;
+            top:16vh;
+        }
+        .history-snapshots h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .history-snapshot {
+            flex: 1;
+            min-width: 300px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            color: white;
+        }
+        .history-snapshot:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+
+        .history-snapshot img {
+            max-width: 100%;
+            height:80%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+         
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lora", serif;
+}
+body {
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    position: relative;
+    font-family: "Lora", serif;
+    overflow-x: hidden;
+    background-image: linear-gradient(90deg,#168aad,#99d98c); 
+}
+.navbar {
+    background-color: rgb(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 10vh;
+    z-index: 100000;
+    position: absolute;
+}
+.logo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.space {
+    flex: 3;
+}
+.menu {
+    flex: 6;
+}
+.pro {
+    color: rgb(143, 174, 201);
+    font-size: 20pt;
+}
+h1 {
+    color: rgb(190, 208, 224);
+}
+.ulcls {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    transition: 0.5s all;
+    z-index: 100000;
+}
+.dropdown-btn{
+    display:none;
+
+}
+.listcls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    flex: 1;
+    border-right: 1px solid #1e2981;
+    cursor: pointer;
+    position: relative;
+    text-transform: capitalize;
+    z-index: 100000;
+}
+.listcls:last-child {
+    border-right: none;
+    z-index: 100000;
+}
+.listcls a {
+    text-decoration: none;
+    color: #f2f2f2;
+
+}
+.listcls:hover a {
+    transition: 0.5s all;
+     z-index: 100000;
+}
+.listcls ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: rgba(35, 35, 35, 0.8);
+    display: none;
+    flex-direction: column;
+    width: 160%;
+    padding-left: 0;
+    z-index: 10;
+    list-style-type: none;
+}
+.listcls:hover ul {
+    display: flex;
+}
+.listcls ul li:hover {
+    background-color: rgb(164, 195, 222);
+    width: 100%;
+}
+.listcls ul li a {
+    color: #f2f2f2;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.listcls ul li {
+    width: 100%;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+.heading {
+    font-family: "Anton SC", sans-serif;
+    font-size: 3em;
+    color: aliceblue;
+    height: 10vh;
+    padding: 10px 20px;
+ }
+             
+.foot{
+    width:100%;
+    height:50vh;
+    top:200vh;
+    position:absolute;
+    padding:0 10px;
+    background-color: rgb(0, 0, 0, 0.4);
+
+}
+.foot2{
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+position: relative;
+height:43vh;
+padding:10px 0;
+}
+.f201{
+flex:1;
+position:relative;
+width:100%;
+height:100%;
+display:flex;
+justify-content: center;
+align-items: center;
+}
+.file5{
+ width: 100%;
+ height: 135%;
+ margin-bottom: -35px;
+ margin-right: 102px;
+
+}
+.f202{
+flex:1;
+position:relative;
+width:100%;
+height:100%;
+}
+.link{
+border-left:2px solid #fff ;
+display:flex;
+top:0;
+padding:0 10px;
+}
+.link h1{
+color:white;
+top:0;
+font-size: 12pt;
+}
+.og{
+color:white;
+margin-top: 2px;
+padding-left: 3px;
+transform: rotate(90deg);
+}
+.og1{
+padding: 20px 10px;
+}
+.og1 ul{
+list-style: none;
+}
+
+.og1 ul li{
+display: block;
+height: 30px;
+line-height: 30px;
+}
+.og1 ul li a{
+text-decoration: none;
+color: #fff;
+font-size: 10pt;
+}
+.oq{
+color:#fff;
+margin-right: 2px;
+}
+.social{
+border-left:2px solid #fff ;
+display:flex;
+top:0;
+padding:0 10px;
+}
+.social h1{
+color:white;
+top:0;
+font-size: 12pt;
+}
+.ki1{
+color:#fff;
+padding:0 3px;
+}
+.txt09{
+color:yellow;
+padding:20px 0 ;
+font-size: 10pt;
+}
+.f203{
+flex:1;
+position:relative;
+width:100%;
+height:100%;
+}
+.f204{
+flex:1;
+position:relative;
+width:100%;
+height:100%;
+}
+.socialicon{
+padding: 10px 57px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+height: auto;
+margin-left: -52px;
+
+}
+.socialicon i{
+padding: 5px 10px;
+background-color: #f3f3f3;
+text-align: center;
+cursor: pointer;
+border-radius: 5px;
+font-size: 18pt;
+}
+.socialicon i:nth-child(1){
+color: #de1414;
+transition: all 0.5s;
+}
+.socialicon i:nth-child(2){
+color: #e455d4;
+transition: all 0.5s;
+}
+.socialicon i:nth-child(3){
+color: #ed8e1a;
+transition: all 0.5s;
+}
+.socialicon i:nth-child(4){
+color: #251aed;
+transition: all 0.5s;
+}
+.socialicon i:nth-child(1):hover{
+background-color: red;
+color: #fff;
+}
+.socialicon i:nth-child(2):hover{
+background-color: rgb(227, 125, 214);
+color: #fff;
+}
+.socialicon i:nth-child(3):hover{
+background-color: rgb(244, 212, 110);
+color: #fff;
+}
+.socialicon i:nth-child(4):hover{
+background-color: rgb(56, 91, 155);
+color: #fff;
+}
+.donate{
+border-left:2px solid #fff ;
+display:flex;
+top:0;
+padding:0 10px;
+}
+.donate h1{
+color:white;
+top:0;
+font-size: 12pt;
+}
+.ki2{
+color:#fff;
+padding:0 3px;
+}
+.txt02{
+display: flex;
+justify-content: center;
+align-items: center;
+padding:20px 0;
+}
+.ki3{
+font-size: 10pt;
+margin-left: -72px;
+}
+.txt02 p{
+color: yellow;
+font-size: 10pt;
+}
+.txt03{
+display:flex;
+padding:30px 0;
+
+}
+.txt03 p{
+color:#fff;
+font-size: 10pt;
+}
+.bt01 {
+background-color: #f2d7ee; 
+color: #000000; 
+border: none; 
+border-radius: 5px; 
+padding: 10px 20px;
+cursor: pointer;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 15px;
+margin-left: 136px;
+}
+
+.bt01:hover {
+background-color: #4361ee;
+color: #f2f2f2;
+cursor: pointer;
+filter: drop-shadow(2px 2px 2px rgb(255, 255, 255));
+}
+.foot3{
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+position: relative;
+height:7vh;
+background-color: rgb(0,0,0,0.5);
+}
+.spanline{
+flex:2;
+position: relative;
+width:100%;
+padding:0 10px;
+}
+.sline1{
+color:#fff;
+font-size:9pt;
+}
+.sline2{
+text-transform: uppercase;
+color: #e4c206;
+font-size: 9pt;
+padding: 0 5px;
+}
+.sline3{
+color: #fff;
+font-size: 9pt;
+}
+.ulcls1{
+flex:1;
+}
+.ulcls2{
+list-style: none;
+display: flex;
+align-items: center;
+padding: 0;
+margin: 0;
+width: 100%;
+
+}
+.lidp{
+display:flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+padding:10px 20px;
+border-right: 2px solid #fff;
+}
+.lidp:last-child{
+border-right: none;
+}
+.lidp a{
+text-decoration: none;
+font-size: 9pt;
+color:#fff;
+
+}  
+.historyImgOne {
+    margin: 50px 0 0 0;
+}
+img {
+    vertical-align: middle;
+    border-style: none;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <span><i class="fa-solid fa-dice pro"></i></span>
+                <h1>azzling </h1>
+            </div>
+            <div class="space"></div>
+            <div class="menu">
+                <div class="dropdown-btn">
+                    <span><i class="fa-solid fa-bars" style="color:white"></i></span>
+                </div>
+                <ul class="ulcls">
+                    <li class="listcls"><a href="index.html">Home</a></li>
+                    <li class="listcls"><a href="#product">what we do <i class="fa-solid fa-caret-down space"></i></a>
+                        <ul>
+                            <li><a href="Sportsfordevelopment.html">Sports for development</a></li>
+                            <li><a href="projectvrddhi.html">Project ‘VRDDHI’</a></li>
+                        </ul>
+                    </li>
+                    <li class="listcls"><a href="OURPATNERS.html">our patners</a></li>
+                    <li class="listcls"><a href="history.html">history</a></li>
+                    <li class="listcls"><a href="journey.html">journey</a></li>
+                    <li class="listcls"><a href="testimonials.html">Testimonials</a></li>
+                    <li class="listcls"><a href="#client">donation <i class="fa-solid fa-caret-down space"></i></a>
+                        <ul>
+                            <li><a href="donateus.html">Donate to us </a></li>
+                            <li><a href="miscales.html">Musicale</a></li>
+                        </ul>
+                    </li>
+                    <li class="listcls"><a href="additionalcontactus.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    
+<div class="container-fluid">
+    <div class="row">
+        <div class="col col-half">
+            <div class="divPgBlock">
+                <h1>STRIVE'S <span>History</span></h1>
+            </div>
+            <div class="divPgBlockText">
+                <p>
+                    Strive was started by Raisah Ila Panda in 2018. Strive's first development project was initiated by Raisah for the children of Ambedkar Basti by holding football training sessions 3 times a week. As a 10 year old, Raemana watched her older sister set up Strive. She was an enthusiastic assistant who went with her often to the training’s, took videos and photos to record this journey and even assisted in setting up this webpage in 2018 since she was a student in an app and website making class.
+                </p>
+                <img src="https://staticg.sportskeeda.com/editor/2023/09/c913e-16952233107599-1920.jpg?w=640" class="img-fluid" alt="Strive activities">
+                <div class="divPgBlockText">
+                    <p>
+                        In fact, Raemana was the first person to donate to this cause with Rs 1000 saved from her birthday gifts. Thus it is no surprise she decided to take the place and shoulder the responsibility now that Raisah is pursuing her undergraduate degree outside Delhi.
+                    </p>
+                    <p>
+                        Strive along with football training imparts life & social skills to the basti children. Strive2.0 has infused more energy and team-spirit to the <span class="spBlack">“play & learn”</span> platform, by encouraging the special/differently abled kids to join-in.
+                    </p>
+                    <p>
+                        After our new CEO (<i>Chief Enthusiastic Officer</i>) has taken over she has now decided to diversify the social development journey in the basti by promoting a full-fledged capacity building program which shall benefit the basti women as a feasible option for livelihood. When asked, Raemana says My project <span class="spBlack">‘VRDDHI’</span> aspires to <span class="spBlack">“teach a man how to fish instead of feeding him fish for a day”</span>.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col col-half">
+            <img src="https://pbs.twimg.com/media/F8H9OJobsAALK2i?format=jpg&name=large" class="img-fluid historyImgOne" alt="Contactimage">
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+       
+        </div>
+        <div class="history-snapshots">
+            <h2>History Snapshots</h2>
+            <div class="history-snapshot">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcHdAZFLnPr6E-IOkXlJq6WHJH1ATxQ1tzuw&s" alt="Snapshot 1" class="history1">
+                
+            </div>
+            <div class="history-snapshot">
+                <img src="https://s.yimg.com/ny/api/res/1.2/dIt5EWjW26wANG0qM69ExQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/globenewswire.com/392945495c3b14098889d443b75751ad" alt="Snapshot 2">
+                
+            </div>
+            <div class="history-snapshot">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd7j5qU301leavPN4hZBCktKA8OmS5jxzxPg&s" alt="Snapshot 3">
+             
+            </div>
+         
+        </div>
+    </div>
+    <div class="foot">     
+        <div class="foot2">
+            <div class="f201">
+                <img src="./assets/images/file (7).png" class="file5"/>
+            </div>
+            <div class="f202">
+                <div class="link">
+                    <div class="og">
+                        <i class="fa-solid fa-link"></i>
+                      </div>
+                    <h1>QUICK LINKS</h1>
+                </div>
+                <div class="og1">
+                    <ul>
+                      <li><i class="fa fa-long-arrow-right oq" ></i> <a href="#">Home</a></li>
+                      <li><i class="fa fa-long-arrow-right oq" aria-hidden="true"></i> <a href="ProjectVrddhi.html">Project 'VRDDHI'</a></li>
+                      <li><i class="fa fa-long-arrow-right oq " aria-hidden="true"></i> <a href="DonateToUs.html">DONATE TO US</a></li>
+                      <li><i class="fa fa-long-arrow-right oq" aria-hidden="true"></i> <a href="OurPartners.html">OUR PARTNERS</a></li>
+                      <li><i class="fa fa-long-arrow-right oq" aria-hidden="true"></i> <a href="Testimonials.html">TESTIMONIALS</a></li>
+                  </ul>
+                  </div>
+            </div>
+            <div class="f203">
+                <div class="social">
+                    <div class="ki1"><i class="fa fa-users" aria-hidden="true"></i></div>
+                    <h1>SOCIALIZE WITH US</h1>
+                   
+                </div>
+                <div class="txt09">
+                    <p>CONTACT US VIA SOCIAL NETWORKS</p>
+                </div>
+                <div class="socialicon">
+                     <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-google"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+            <div class="f204">
+                <div class="donate">
+                    <div class="ki2"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                    <h1>DONATE TO US</h1>
+                    
+                </div>
+                <div class="txt02">
+                <div class="ki3"><i class="fa-solid fa-handshake" style="color: #FFD43B;"></i></div>
+                <p>YOUR CONTRIBUTION MATTERS TO US</p>
+            </div>
+            <div class="txt03">
+                <p>Please donate to us and bring sustainable change to a child’s future.</p>
+            </div>
+            <div class="bt1">
+                <button class="bt01">DONATE TO US<i class="fa-solid fa-arrow-right" style="font-size: 12px; padding-left: 3px;width:15px ;color: #000000;"></i></button>
+            </div>
+            </div>
+        </div>
+        <div class="foot3">
+            <div class="spanline">
+                <span class="sline1">2024 Dazzling.Org</span>
+                <span class="sline2">Powered By</span>
+                <span class="sline3">Dazzling Development</span>
+            </div>
+            <div class="ulcls1">
+                <ul class="ulcls2">
+                    <li class="lidp"><a>Home</a></li>
+                    <li class="lidp"><a>What We Do</a></li>
+                    <li class="lidp"><a>Our Patner</a></li>
+                    <li class="lidp"><a>Contact Us</a></li>
+                    </ul>
+            </div>
+        </div>
+</body>
+</html>
